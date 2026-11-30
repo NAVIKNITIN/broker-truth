@@ -1,0 +1,8 @@
+{
+  "name": "broker-truth",
+  "private": true,
+  "description": "Visit notes that outlive the broker pitch",
+  "scripts": {
+    "start": "python3 -m http.server 4173"
+  }
+}
